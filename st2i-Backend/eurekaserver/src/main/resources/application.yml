@@ -1,0 +1,12 @@
+eureka:
+  client:
+    fetch-registry: 'false'
+    register-with-eureka: 'false'
+spring:
+  application:
+    name: eurekaserver
+  cloud:
+    config:
+      enabled: 'false'
+server:
+  port: '8761'
